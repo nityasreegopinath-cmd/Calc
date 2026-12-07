@@ -1,0 +1,21 @@
+.container
+{
+    border: 3px solid black;
+    width: 15%;
+    padding: 80px;
+    background: bisque;
+    border-radius: 10px;
+}
+
+button
+{
+    border-radius: 30%;
+    border: 4px solid red;
+    
+}
+
+.parent
+{
+    display: flex;
+    justify-content: space-around;
+}
