@@ -36,6 +36,8 @@ calc.html
 </head>
 
 <body>
+    <h1 align="center">Calculator</h1>
+    <h2 align="center">G Nitya Sree (26012026)</h2>
     <div class="container">
 
         <input type="text" disabled id="display">
